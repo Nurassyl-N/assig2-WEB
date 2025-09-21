@@ -1,0 +1,156 @@
+body {
+    background-color: gray;
+}
+
+p:first-of-type {
+    color: brown;
+}
+
+
+p:last-of-type {
+    color: blue;
+    font-family: Arial, sans-serif;
+}
+
+.group {
+    color: red;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+#special {
+    color: green;
+    font-family: 'Courier', monospace;
+    font-weight: bold;
+}
+
+.highlight {
+    background-color: aqua;
+}
+
+#main-heading {
+    color: darkblue;
+    text-align: center;
+}
+
+
+.header {
+    background-color: blanchedalmond;
+    color: chocolate;
+    text-align: center;
+    padding: 20px;
+}
+
+.main-content {
+    background-color: #f2f2f2;
+    padding: 20px;
+}
+
+.footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+}
+
+.box {
+    background-color: lightblue;
+    padding: 20px;
+    border: 5px;
+    margin: 30px;
+    text-align: center;
+}
+
+.second-box {
+    background-color: lightpink;
+    padding: 30px;
+    border: 3px;
+    margin: 10px;
+    text-align: center;
+}
+
+.static {
+    position: static;
+    background-color: lavender;
+    padding: 20px;
+    margin: 10px;
+    text-align: center;
+}
+
+.relative {
+    position: relative;
+    top: 20px;
+    left: 30px;
+    background-color: blue;
+    padding: 20px;
+    margin: 10px;
+    text-align: center;
+}
+
+.absolute {
+    position: absolute;
+    top: 50px;
+    right: 20px;
+    background-color: salmon;
+    padding: 20px;
+    margin: 10px;
+    text-align: center;
+}
+
+.container {
+    position: relative;
+    height: 200px;
+    border: 2px;
+    margin: 40px;
+    background-color: aquamarine;
+    text-align: center;
+}
+
+h1 {
+    font-size: 32px;
+    color: darkblue;
+}
+
+h2 {
+    font-size: 150%;
+    color: darkgoldenrod;
+}
+
+h3 {
+    font-size: 2em;
+    color: darkolivegreen;
+}
+
+h4 {
+    font-size: 90%;
+    color: whitesmoke;
+}
+
+img {
+    width: 50%;
+    max-width: 300px;
+    border: 2px;
+}
+
+.left {
+    width: 40%;
+    height: 100px;
+    background-color: darkslateblue;
+    float: left;
+    text-align: center;
+    line-height: 100px;
+}
+
+.right {
+    width: 40%;
+    height: 100px;
+    background-color: forestgreen;
+    float: right;
+    text-align: center;
+    line-height: 100px;
+}
+
+.content {
+    clear: both;
+    background-color: hotpink;
+    padding: 10px;
+    margin-top: 10px;
+}
